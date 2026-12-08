@@ -1,0 +1,12 @@
+project-includes = ["**/*.py"]
+project-excludes = [
+  "venv/**",
+  ".venv/**",
+  "**/__pycache__/**",
+  "**/migrations/**",
+]
+search-path = ["."]
+python-interpreter-path = "./venv/Scripts/python.exe"
+
+[errors]
+missing-attribute = "ignore"

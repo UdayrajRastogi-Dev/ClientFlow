@@ -1,0 +1,76 @@
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+media/*
+staticfiles/*
+!.gitkeep
+
+# Node.js
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+.vercel/
+
+# Build and cache
+build/
+coverage/
+.cache/
+*.log
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# PostgreSQL and database backups
+*.sql
+*.dump
+*.backup
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.old
+*.orig
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
